@@ -1,0 +1,146 @@
+/* Fonte e corpo da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff0f5; /* rosa clarinho it girl */
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ff69b4; /* rosa vibrante */
+    color: #6d083e;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ffe4e1; /* muda a cor ao passar o mouse */
+}
+
+/* Posts */
+main {
+    padding: 20px 0;
+}
+
+.post {
+    background-color: white;
+    padding: 25px;
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+.post h2 {
+    color: #ff1493; /* rosa forte */
+    margin-bottom: 15px;
+}
+
+.post p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Sobre Mim */
+.sobre-mim {
+    background-color: #ffe4e1; /* rosa clarinho diferenciado */
+    padding: 25px;
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sobre-mim h2 {
+    color: #ff1493; /* mesma cor dos títulos dos posts */
+    margin-bottom: 15px;
+}
+
+.sobre-mim p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+/* Foto Sobre Mim */
+.foto-sobre {
+    display: block;
+    margin: 0 auto 20px auto; /* centraliza e dá espaço embaixo */
+    width: 500px;  /* largura aproximada de um 3x4 */
+    height: 150px; /* altura aproximada de um 3x4 */
+    object-fit: cover; /* garante que a imagem não fique esticada */
+    border-radius: 10px; /* cantinhos arredondados */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* sombra fofinha */
+}
+
+header {
+    background-color: #b81868; /* cor de fallback caso a imagem não carregue */
+    background-image: url(fundohellokitty.png);
+    background-size: cover; /* cobre todo o header */
+    background-position: center; /* centraliza a imagem */
+    background-repeat: no-repeat; /* não repete a imagem */
+    color: rgb(236, 10, 153);
+    text-align: center;
+    padding: 40px 30px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+
+/* Seleciona todos os links do menu */
+nav a {
+    background-color: rgba(248, 6, 107, 0.808); /* cor de fundo semitransparente */
+    padding: 8px 15px; /* espaço interno para ficar tipo retângulo */
+    border-radius: 8px; /* cantos arredondados */
+    text-decoration: none; /* tira o sublinhado */
+    color: white; /* cor do texto, pode ajustar */
+    transition: 0.3s; /* efeito suave ao passar o mouse */
+}
+
+/* Efeito quando passar o mouse */
+nav a:hover {
+    background-color: #fff; /* muda o fundo ao passar o mouse */
+    color: #ff69b4; /* muda a cor do texto */
+}
+
+/* Rodapé */
+footer {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
